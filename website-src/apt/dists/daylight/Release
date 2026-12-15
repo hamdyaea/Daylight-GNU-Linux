@@ -7,8 +7,8 @@ Components: main
 Acquire-By-Hash: yes
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
-Date: Tue, 15 Dec 2026 00:02:52 +0000
-Valid-Until: Thu, 14 Jan 2027 00:02:52 +0000
+Date: Tue, 15 Dec 2026 23:31:52 +0000
+Valid-Until: Thu, 14 Jan 2027 23:31:52 +0000
 Description: Daylight GNU/Linux candidate packages
 SHA256:
  5368df926b87fba89e30574e5317398fd4dd8063e3e60a5a0f82603354a75514 97436 main/binary-amd64/Packages
