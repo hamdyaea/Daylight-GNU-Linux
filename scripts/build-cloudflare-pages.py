@@ -23,7 +23,8 @@ def main():
  routes={'/robots.txt','/sitemap.xml'}
  for page in out.rglob('*.html'):
   path='/'+str(page.relative_to(out))
-  routes.add(path)
+  # Group legacy HTML files, keeping extensionless URLs and static assets separate.
+  routes.add('/old/site/*.html' if path.startswith('/old/site/') else path)
   if path.endswith('/index.html'):
    routes.add(path[:-10])
    if path != '/index.html':routes.add(path[:-11])
