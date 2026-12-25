@@ -10,8 +10,8 @@ Components: main
 Acquire-By-Hash: yes
 NotAutomatic: yes
 ButAutomaticUpgrades: yes
-Date: Fri, 25 Dec 2026 00:41:40 +0000
-Valid-Until: Sun, 24 Jan 2027 00:41:40 +0000
+Date: Fri, 25 Dec 2026 23:19:24 +0000
+Valid-Until: Sun, 24 Jan 2027 23:19:24 +0000
 Description: Daylight GNU/Linux candidate packages
 SHA256:
  5368df926b87fba89e30574e5317398fd4dd8063e3e60a5a0f82603354a75514 97436 main/binary-amd64/Packages
@@ -20,15 +20,15 @@ SHA256:
  000b5d23fe20a875dbb261c165f476a6b6f7a1864c4d27cc0396333e1255742c 15506 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQGzBAEBCAAdFiEEsFdfghox3SB1PeB8UNISQPS8sC4FAmstu8QACgkQUNISQPS8
-sC7GUAv+K7SOrjdqVopQ3f3aw6CYOO/Hy/P+OLTIru2UqO2ofoKGGfFb/gwkYLON
-ckCTLS8ERzVdv4Wv6REoPKYnQU8EAz+5T+LoivxnLouqbwr5hAYfrCZRUnmjCeCg
-jCiGK3wcReWsbYHXu5xVXEYIcXgoNfMxgPnYhsZX4vxrZJ0EbTk2NpSbJvi1x2vf
-Ih1RvJYHTN6WIv8bFfozYBZGODfSqicdHEIAPV4Hl4d+k9VGEarg99DKi12DZnDh
-OP/o9CIiUiUFJqxRCjnZbq/9xKwhUiFvWHXTfp617EW1+FmvKh13NIfUDOmdBztK
-wAecem/IodePevlpv4FqW8QkvknJRiC6PzXUfhzbRK5zVtyMEOyxn0Arqdo0UlDc
-Q/Vz3Q2g0F3PZU2/OwAEzEaOWeBABVmIXPiAHFn0Lr55vIpFO1JyzDSqcDcyboUr
-Rpxif+HTLAdLwCkhJPGi5aomxcbm4HPY6cMVEBXZrKfIsqWoui3TC5E/vZyf6V71
-ifIyDdGC
-=Gmtr
+iQGyBAEBCAAdFiEEsFdfghox3SB1PeB8UNISQPS8sC4FAmsu+fwACgkQUNISQPS8
+sC4e3Qv4iTI8uIbemcLlWAy0f1mSoy9dycwK3N0NvKSkc8AY/Xv6cs6Z+6qYunH5
+IQBAFdulvnElmj0mJlebyOLe4o7g5vZp8+OLJAccja0f0aqbi5mlKW9peUtE3151
+fdSKPCK46jvyUe7Dp+VF5fHW+0fq+EOmYvB7ivkXWmibsi76OIMcucfsHKKAboVn
+9be8TrXzsMf+D4K10n7bcSLBriBjbVUlPjm+DuCJgfuGb19iUOlUrt33B1JUrSPH
+2Nk02iuDLalz3gE+15TPrsc7SUGVoV3kpxjeC47UEx7OsYsWZZnCGC37PllMcXUL
+7yOMEEqYYdJcbMbw6ZVMDKWAVuxkv6OQUQEGdlqou3SJ1k+w6FZRzYdM00RuVM1n
++sqIUWEkBi2D7/bWwsfIWheAedx6xUyxe7TTPbyqSbb1siUiPcmneAGW6k17p/9H
++7dQfWvZpvxETV2OGJat7fM0I8r+Feq6Rw+SaQCOcu1CqG4jf4DUPoVj6HTrzUIz
+tHC9rwA=
+=shXK
 -----END PGP SIGNATURE-----
