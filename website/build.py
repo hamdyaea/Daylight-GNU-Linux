@@ -60,7 +60,7 @@ COPY = {
   'old_site': 'Visit the previous website', 'old_sources': 'Browse the preserved source branches',
   'privacy': 'Privacy, plainly.', 'privacy_text': 'Daylight works locally by default. Opening its terminal does not make an external request. The optional boot counter is a separate package, off until explicitly enabled. It counts received boot events, not unique users. No production collector is activated by the installer.',
   'web_privacy': 'This static website includes no analytics scripts, advertising trackers or external fonts. Hosting and network providers can see connection metadata and may use security cookies; this is not a promise of anonymous transport.',
-  'credits': 'Photographic credits', 'verified': 'Inspect the validation evidence', 'footer': 'Created by Hamdy Abou El Anein. Daylight code: GNU GPL v3. Artwork credits are provided separately.',
+  'credits': 'Photographic credits', 'verified': 'Inspect the validation evidence', 'footer': '© 2017–2027 · Created by Hamdy Abou El Anein. Daylight code: GNU GPL v3. Artwork credits are provided separately.',
   'skip': 'Skip to content', 'copy': 'Copy command', 'more': 'Documentation & source', 'live_caption': 'Real live-session screenshot from the published candidate.'
  },
  'fr': {
@@ -102,7 +102,7 @@ COPY = {
   'old_site': 'Visiter l’ancien site', 'old_sources': 'Consulter les branches archivées',
   'privacy': 'La confidentialité, clairement.', 'privacy_text': 'Daylight fonctionne localement par défaut. Son terminal n’effectue aucune requête externe à l’ouverture. Le compteur de démarrages est un paquet séparé, désactivé jusqu’à votre choix explicite. Il compte des événements reçus, pas des utilisateurs uniques. Le script n’active aucun collecteur de production.',
   'web_privacy': 'Ce site statique ne contient aucun script analytique, traqueur publicitaire ou police externe. Les prestataires d’hébergement et de réseau peuvent voir les métadonnées de connexion et utiliser des cookies de sécurité : le transport n’est pas présenté comme anonyme.',
-  'credits': 'Crédits photographiques', 'verified': 'Consulter les preuves de validation', 'footer': 'Créé par Hamdy Abou El Anein. Code Daylight : GNU GPL v3. Crédits des images disponibles séparément.',
+  'credits': 'Crédits photographiques', 'verified': 'Consulter les preuves de validation', 'footer': '© 2017–2027 · Créé par Hamdy Abou El Anein. Code Daylight : GNU GPL v3. Crédits des images disponibles séparément.',
   'skip': 'Aller au contenu', 'copy': 'Copier la commande', 'more': 'Documentation et sources', 'live_caption': 'Capture réelle de la session live de la version candidate publiée.'
  }
 }
